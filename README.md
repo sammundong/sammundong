@@ -6,7 +6,7 @@
 
 <br>
 
-<a href="https://3jik.com"><img src="https://img.shields.io/badge/직직직-3jik.com-2F63E8?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+<a href="https://www.3jik.com/landing/jik"><img src="https://img.shields.io/badge/직직직-3jik.com-2F63E8?style=flat-square&logo=googlechrome&logoColor=white" /></a>
 <a href="https://ls011031.tistory.com"><img src="https://img.shields.io/badge/Blog-Tistory-FF5A4A?style=flat-square&logo=tistory&logoColor=white" /></a>
 <a href="https://sammundong.github.io/jjj-blog/"><img src="https://img.shields.io/badge/직직직_블로그-GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white" /></a>
 <br>
@@ -26,6 +26,43 @@
 - 🎨 동아대 **CGLAB · PLLAB** 학부인턴으로 그래픽스(OpenGL · WebGL · Metal) 등을 공부했어요.
 - 👥 **GDSC DAU 1기 Lead** 로 커뮤니티를 이끌고, 컨퍼런스 **Code Bridge** 를 총괄했어요.
 - 🏅 IR 피칭 · 창업 · 해커톤 대회에서 **대상 4회 포함 13회 수상**했어요.
+
+<br>
+
+## 📣 직직직 공식 채널
+
+<div align="center">
+
+<h3>🏗️ 부울경 건설 현장과 사람을 잇는 <b>직직직</b></h3>
+<p><sub>기능공 · 기업 · 인력사무소를 한 번에 연결하는 건설 인력 매칭 플랫폼</sub></p>
+
+<table>
+<tr>
+<td align="center" width="33%">
+<a href="https://www.3jik.com/landing/jik"><img src="https://cdn.simpleicons.org/googlechrome/2F63E8" width="52" height="52" /></a>
+<h3>직직직 홈페이지</h3>
+<sub>서비스 소개 · 시작하기</sub>
+<br><br>
+<a href="https://www.3jik.com/landing/jik"><img src="https://img.shields.io/badge/바로가기_→-2F63E8?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+</td>
+<td align="center" width="33%">
+<a href="https://www.instagram.com/jik3_official/"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="52" height="52" /></a>
+<h3>Instagram</h3>
+<sub>@jik3_official · 현장 소식</sub>
+<br><br>
+<a href="https://www.instagram.com/jik3_official/"><img src="https://img.shields.io/badge/팔로우하기_→-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+</td>
+<td align="center" width="33%">
+<a href="https://blog.naver.com/jik3_ops"><img src="https://cdn.simpleicons.org/naver/03C75A" width="52" height="52" /></a>
+<h3>네이버 블로그</h3>
+<sub>jik3_ops · 현장 꿀팁</sub>
+<br><br>
+<a href="https://blog.naver.com/jik3_ops"><img src="https://img.shields.io/badge/구독하기_→-03C75A?style=for-the-badge&logo=naver&logoColor=white" /></a>
+</td>
+</tr>
+</table>
+
+</div>
 
 <br>
 
@@ -89,7 +126,7 @@
 <p align="center"><sub><b>STARTUP · 직직직</b></sub></p>
 <p align="center">부울경 건설 현장과 기능공 · 기업 · 인력사무소를<br>한 번에 잇는 매칭 서비스를 만들어요.</p>
 <p align="center"><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" /> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" /> <img src="https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white" /></p>
-<p>▸ <a href="https://3jik.com"><b>직직직</b></a> — 서비스 기획부터 앱 · 서버 개발까지<br>
+<p>▸ <a href="https://www.3jik.com/landing/jik"><b>직직직</b></a> — 서비스 기획부터 앱 · 서버 개발까지<br>
 ▸ <a href="https://github.com/sammundong/JikGong_co."><b>JikGong_co.</b></a> — 기업용 직공 서비스</p>
 </td>
 <td width="50%" valign="top">
