@@ -78,17 +78,69 @@
 
 <br>
 
-## 📂 Projects
+## 📂 What I Build
 
-| 프로젝트 | 소개 | Stack |
-|---|---|:---:|
-| 🏗️ **[직직직](https://3jik.com)** | 부울경 건설 인력 매칭 플랫폼 (기능공 · 기업 · 인력사무소) | Android · Kotlin · Spring |
-| 📰 **[jjj-blog](https://github.com/sammundong/jjj-blog)** | 직직직 블로그 글 · 카드뉴스 자동 생성 + GitHub Pages 배포 | Python · GitHub Actions |
-| 🎖️ **[밀월렛](https://github.com/sammundong/milwallet)** | 군인 자기계발 플랫폼 | JavaScript |
-| 🧊 **[3DWebDB](https://github.com/sammundong/3DWebDB)** | 웹 3D 프로젝트 | JavaScript |
-| 🎨 **[learnopengl](https://github.com/sammundong/learnopengl)** | OpenGL 그래픽스 학습 | C · OpenGL |
-| 🗺️ **[h3](https://github.com/sammundong/h3)** | Uber H3 공간 인덱스 알고리즘 실습 | Python · Jupyter |
-| ⚡ **[DevFest 2022 CodeJam](https://github.com/sammundong/Devfest2022-React-CodeJam-Backend)** | GDG DevFest 2022 React CodeJam 백엔드 | Python |
+<p align="center"><i>이런 것들을 만들고 있어요</i></p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">🏗️<br>건설 인력 매칭 플랫폼</h3>
+<p align="center"><sub><b>STARTUP · 직직직</b></sub></p>
+<p align="center">부울경 건설 현장과 기능공 · 기업 · 인력사무소를<br>한 번에 잇는 매칭 서비스를 만들어요.</p>
+<p align="center"><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" /> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" /> <img src="https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white" /></p>
+<p>▸ <a href="https://3jik.com"><b>직직직</b></a> — 서비스 기획부터 앱 · 서버 개발까지<br>
+▸ <a href="https://github.com/sammundong/JikGong_co."><b>JikGong_co.</b></a> — 기업용 직공 서비스</p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">🤖<br>콘텐츠 자동화</h3>
+<p align="center"><sub><b>AUTOMATION · jjj-blog</b></sub></p>
+<p align="center">매일 블로그 글과 카드뉴스 이미지를 자동으로 만들고<br>복붙용 페이지까지 배포해요.</p>
+<p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" /> <img src="https://img.shields.io/badge/Pages-222222?style=flat-square&logo=githubpages&logoColor=white" /></p>
+<p>▸ <a href="https://github.com/sammundong/jjj-blog"><b>jjj-blog</b></a> — 글 · 카드 이미지 자동 생성<br>
+▸ <a href="https://sammundong.github.io/jjj-blog/"><b>복붙 페이지</b></a> — GitHub Pages 자동 배포</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">📱<br>모바일 앱 개발</h3>
+<p align="center"><sub><b>MOBILE · Android · Flutter</b></sub></p>
+<p align="center">Android와 Flutter로 실제 사용자가 쓰는 앱을 만들어요.</p>
+<p align="center"><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" /> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" /> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" /></p>
+<p>▸ <b>직공 앱</b> — 건설 인력 매칭 Android 앱<br>
+▸ <a href="https://github.com/sammundong/milwallet"><b>밀월렛</b></a> — 군인 자기계발 플랫폼<br>
+▸ <a href="https://github.com/sammundong/kotlin_study"><b>kotlin_study</b></a> — Kotlin 스터디</p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">🎨<br>3D 그래픽스</h3>
+<p align="center"><sub><b>GRAPHICS · CGLAB</b></sub></p>
+<p align="center">CGLAB 학부인턴으로 OpenGL · WebGL · Metal을 다루며<br>렌더링을 공부했어요.</p>
+<p align="center"><img src="https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white" /> <img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white" /> <img src="https://img.shields.io/badge/Metal-8A8A8A?style=flat-square&logo=apple&logoColor=white" /></p>
+<p>▸ <a href="https://github.com/sammundong/learnopengl"><b>learnopengl</b></a> — OpenGL 렌더링 학습<br>
+▸ <a href="https://github.com/sammundong/3DWebDB"><b>3DWebDB</b></a> — 웹 3D 프로젝트<br>
+▸ <b>Metal Guide</b> — Metal 튜토리얼 제작</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">🧠<br>알고리즘 · 데이터</h3>
+<p align="center"><sub><b>PROBLEM SOLVING</b></sub></p>
+<p align="center">알고리즘 문제를 꾸준히 풀고<br>공간 데이터 알고리즘도 실습했어요.</p>
+<p align="center"><img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" /></p>
+<p>▸ <a href="https://github.com/sammundong/PS"><b>PS</b></a> — C++ 알고리즘 문제 풀이<br>
+▸ <a href="https://github.com/sammundong/h3"><b>h3</b></a> — Uber H3 공간 인덱스 실습</p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">👥<br>개발 커뮤니티</h3>
+<p align="center"><sub><b>COMMUNITY · GDSC DAU</b></sub></p>
+<p align="center">GDSC DAU 1기 Lead로 스터디와 컨퍼런스를 열고<br>해커톤에 꾸준히 참여했어요.</p>
+<p align="center"><img src="https://img.shields.io/badge/Google_Developers-4285F4?style=flat-square&logo=google&logoColor=white" /> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" /></p>
+<p>▸ <a href="https://gdsc-donga.github.io/codebridge"><b>Code Bridge</b></a> — GDSC 컨퍼런스 총괄<br>
+▸ <a href="https://github.com/sammundong/Devfest2022-React-CodeJam-Backend"><b>DevFest 2022 CodeJam</b></a> — 백엔드<br>
+▸ <a href="https://github.com/GDSC-DONGA/Full-Stack-Study"><b>Full-Stack Study</b></a> — GDSC 풀스택 스터디</p>
+</td>
+</tr>
+</table>
 
 <br>
 
