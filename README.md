@@ -224,5 +224,5 @@
 | 2024.03 ~ | 🚀 **직직직 대표** (Founder) |
 | 2022.08 ~ 2024.01 | 🔬 동아대학교 CGLAB 학부인턴 |
 | 2022 | 🎤 GDSC Conference **Code Bridge** 총괄 [🔗](https://gdsc-donga.github.io/codebridge) |
+| 2022 | 👥 Google Developer Student Clubs DAU 1기 **Lead** |
 | 2021.09 ~ 2022.08 | 🔬 동아대학교 PLLAB 학부인턴 |
-| 1기 | 👥 Google Developer Student Clubs DAU 1기 **Lead** |
