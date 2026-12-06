@@ -4,7 +4,7 @@
 
 **Welcome to my profile**
 
-<img src="https://img.shields.io/badge/Awards-13-FFB400?style=flat-square&logo=trophy&logoColor=white" />
+<img src="https://img.shields.io/badge/Awards-13-FFB400?style=flat-square" />
 <img src="https://img.shields.io/badge/Founder-직공-2F63E8?style=flat-square" />
 <img src="https://img.shields.io/badge/GDSC_DAU-1st_Lead-4285F4?style=flat-square&logo=google&logoColor=white" />
 
@@ -58,9 +58,9 @@
 
 ## 📜 My History
 
-### 🏆 Awards
+### 🏅 Awards
 
-> 🏆 대상 · 🥇 최우수상 · 🥈 우수상 · 🥉 장려상
+> 🏅 대상 · 🥇 최우수상 · 🥈 우수상 · 🥉 장려상
 
 | 일자 | 수상 | 대회 | 주최 |
 |:---:|:---:|---|---|
@@ -68,14 +68,14 @@
 | 2026.09 | 🥇 최우수상 | 꿈터플러스 Dream-Camp 4기 Pre Start-up Championship | 꿈터플러스 |
 | 2026.08 | 🥈 우수상 | 2026 BUSAN 90일 크루 챌린지 데모데이 | 부산기술창업투자원 |
 | 2026.07 | 🥉 장려상 | 2026 부산 앵커 대학 창업동아리 성과공유회 | 부경대학교 |
-| 2026.02 | 🏆 대상 | ML 고객 페르소나 기반 시장검증 및 창업 시뮬레이션 경진대회 | 동아대학교 RISE사업단 |
+| 2026.02 | 🏅 대상 | ML 고객 페르소나 기반 시장검증 및 창업 시뮬레이션 경진대회 | 동아대학교 RISE사업단 |
 | 2025.12 | 🥇 최우수상 | 2025 Dau_RI Final Stage IR Contest | 동아대학교 |
-| 2025.09 | 🏆 대상 | 2025 Project Root-B IR DAY | 코리아스타트업포럼 |
+| 2025.09 | 🏅 대상 | 2025 Project Root-B IR DAY | 코리아스타트업포럼 |
 | 2025.02 | 🥉 장려상 | 2024학년도 동아대학교 창업동아리 | 동아대학교 창업지원단 |
 | 2024 | 🥈 우수상 | 제1회 전국대학 소프트웨어 성과 공유 포럼 | — |
-| 2023 | 🏆 대상 | GDSC 부산 연합 해커톤 “JUST CODE IT” | GDSC 부산 |
-| 2023 | 🏆 대상 | 제4회 대학생 지산학 아이디어 경진대회 [🔗](https://m.cnbnews.com/m/m_article.html?no=635238) | — |
-| 2022 | 🏆 부산시장상 | 지역현안해결대학수업지원 프로젝트 (1등) [🔗](https://www.nbntv.kr/news/articleView.html?idxno=285550) | 부산광역시 |
+| 2023 | 🏅 대상 | GDSC 부산 연합 해커톤 “JUST CODE IT” | GDSC 부산 |
+| 2023 | 🏅 대상 | 제4회 대학생 지산학 아이디어 경진대회 [🔗](https://m.cnbnews.com/m/m_article.html?no=635238) | — |
+| 2022 | 🏅 부산시장상 | 지역현안해결대학수업지원 프로젝트 (1등) [🔗](https://www.nbntv.kr/news/articleView.html?idxno=285550) | 부산광역시 |
 | 2021 | 🥇 최우수상 | DAU DevDay | 동아대학교 |
 
 ### 💼 Experience & Activities
