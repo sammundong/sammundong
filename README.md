@@ -8,7 +8,7 @@
 
 <a href="https://www.3jik.com/landing/jik"><img src="https://img.shields.io/badge/직직직-3jik.com-2F63E8?style=flat-square&logo=googlechrome&logoColor=white" /></a>
 <a href="https://ls011031.tistory.com"><img src="https://img.shields.io/badge/Blog-Tistory-FF5A4A?style=flat-square&logo=tistory&logoColor=white" /></a>
-<a href="https://sammundong.github.io/jjj-blog/"><img src="https://img.shields.io/badge/직직직_블로그-GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white" /></a>
+<a href="https://blog.naver.com/jik3_ops"><img src="https://img.shields.io/badge/직직직_블로그-NAVER-03C75A?style=flat-square&logo=naver&logoColor=white" /></a>
 <br>
 <img src="https://img.shields.io/badge/Awards-13-FFB400?style=flat-square" />
 <img src="https://img.shields.io/badge/Founder-직직직-2F63E8?style=flat-square" />
@@ -22,9 +22,9 @@
 ## 🙋‍♂️ About Me
 
 - 🚀 **직직직 대표** — 부울경 건설 현장과 기능공·인력을 잇는 매칭 플랫폼을 만들고 있어요.
-- 📱 **Android / Kotlin** 으로 앱을 만들고, 서버는 **Kopring(Kotlin + Spring)** 을 공부하고 있어요.
+- 📱 <b>Android / Kotlin</b>으로 앱을 만들고, 서버는 <b>Kopring(Kotlin + Spring)</b>을 공부하고 있어요.
 - 🎨 동아대 **CGLAB · PLLAB** 학부인턴으로 그래픽스(OpenGL · WebGL · Metal) 등을 공부했어요.
-- 👥 **GDSC DAU 1기 Lead** 로 커뮤니티를 이끌고, 컨퍼런스 **Code Bridge** 를 총괄했어요.
+- 👥 <b>GDSC DAU 1기 Lead</b>로 커뮤니티를 이끌고, 컨퍼런스 <b>Code Bridge</b>를 총괄했어요.
 - 🏅 IR 피칭 · 창업 · 해커톤 대회에서 **대상 4회 포함 13회 수상**했어요.
 
 <br>
@@ -38,7 +38,7 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="240">
+<td align="center" valign="top" width="200">
 <br>
 <a href="https://www.3jik.com/landing/jik"><img src="https://cdn.simpleicons.org/googlechrome/2F63E8" width="56" height="56" /></a>
 <br><br>
@@ -49,7 +49,7 @@
 <a href="https://www.3jik.com/landing/jik"><img src="https://img.shields.io/badge/바로가기_→-2F63E8?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <br><br>
 </td>
-<td align="center" valign="top" width="240">
+<td align="center" valign="top" width="200">
 <br>
 <a href="https://www.instagram.com/jik3_official/"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="56" height="56" /></a>
 <br><br>
@@ -60,7 +60,7 @@
 <a href="https://www.instagram.com/jik3_official/"><img src="https://img.shields.io/badge/바로가기_→-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 <br><br>
 </td>
-<td align="center" valign="top" width="240">
+<td align="center" valign="top" width="200">
 <br>
 <a href="https://blog.naver.com/jik3_ops"><img src="https://cdn.simpleicons.org/naver/03C75A" width="56" height="56" /></a>
 <br><br>
@@ -121,7 +121,7 @@
 <div align="center">
 <img src="https://img.shields.io/badge/Android_Studio-3DDC84.svg?style=for-the-badge&logo=androidstudio&logoColor=white" />&nbsp;
 <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000.svg?style=for-the-badge&logo=intellijidea&logoColor=white" />&nbsp;
-<img src="https://img.shields.io/badge/VSCode-007ACC.svg?style=for-the-badge&logo=visualstudiocode&logoColor=white" />&nbsp;
+<img src="https://img.shields.io/badge/VS_Code-007ACC.svg?style=for-the-badge" />&nbsp;
 <img src="https://img.shields.io/badge/Jupyter-F37626.svg?style=for-the-badge&logo=jupyter&logoColor=white" />
 </div>
 
@@ -147,7 +147,7 @@
 <p align="center">매일 블로그 글과 카드뉴스 이미지를 자동으로 만들고<br>복붙용 페이지까지 배포해요.</p>
 <p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" /> <img src="https://img.shields.io/badge/Pages-222222?style=flat-square&logo=githubpages&logoColor=white" /></p>
 <p>▸ <a href="https://github.com/sammundong/jjj-blog"><b>jjj-blog</b></a> — 글 · 카드 이미지 자동 생성<br>
-▸ <a href="https://sammundong.github.io/jjj-blog/"><b>복붙 페이지</b></a> — GitHub Pages 자동 배포</p>
+▸ <a href="https://blog.naver.com/jik3_ops"><b>직직직 네이버 블로그</b></a> — 매주 월 · 수 · 금 발행</p>
 </td>
 </tr>
 <tr>
@@ -204,17 +204,17 @@
 | 일자 | 수상 | 대회 | 주최 |
 |:---:|:---:|---|---|
 | 2026.09 | 🥈 우수상 | 2026 캠퍼스 리빙랩 지역문제 해결 아이디어 공모전 | 동아대학교 |
-| 2026.09 | 🥇 최우수상 | 꿈터플러스 Dream-Camp 4기 Pre Start-up Championship | 꿈터플러스 |
+| 2026.09 | 🥇 최우수상 | 꿈터플러스 Dream-Camp 4기 Pre Start-up Championship | — |
 | 2026.08 | 🥈 우수상 | 2026 BUSAN 90일 크루 챌린지 데모데이 | 부산기술창업투자원 |
-| 2026.07 | 🥉 장려상 | 2026 부산 앵커 대학 창업동아리 성과공유회 | 부경대학교 |
+| 2026.07 | 🥉 장려상 | 2026 부산 앵커 대학 창업동아리 성과공유회 | — |
 | 2026.02 | 🏅 대상 | ML 고객 페르소나 기반 시장검증 및 창업 시뮬레이션 경진대회 | 동아대학교 RISE사업단 |
 | 2025.12 | 🥇 최우수상 | 2025 Dau_RI Final Stage IR Contest | 동아대학교 |
 | 2025.09 | 🏅 대상 | 2025 Project Root-B IR DAY | 코리아스타트업포럼 |
 | 2025.02 | 🥉 장려상 | 2024학년도 동아대학교 창업동아리 | 동아대학교 창업지원단 |
 | 2024 | 🥈 우수상 | 제1회 전국대학 소프트웨어 성과 공유 포럼 | — |
 | 2023 | 🏅 대상 | GDSC 부산 연합 해커톤 “JUST CODE IT” | GDSC 부산 |
-| 2023 | 🏅 대상 | 제4회 대학생 지산학 아이디어 경진대회 [🔗](https://m.cnbnews.com/m/m_article.html?no=635238) | — |
-| 2022 | 🏅 부산시장상 | 지역현안해결대학수업지원 프로젝트 (1등) [🔗](https://www.nbntv.kr/news/articleView.html?idxno=285550) | 부산광역시 |
+| 2023 | 🏅 대상 | 제4회 대학생 지산학 아이디어 경진대회 (팀) [🔗](https://m.cnbnews.com/m/m_article.html?no=635238) | 부산시 · 부산테크노파크 |
+| 2022 | 🥇 최우수상 (부산시장상) | 지역현안해결대학수업지원 프로젝트 [🔗](https://www.nbntv.kr/news/articleView.html?idxno=285550) | 부산평생교육진흥원 |
 | 2021 | 🥇 최우수상 | DAU DevDay | 동아대학교 |
 
 ### 💼 Experience & Activities
@@ -223,6 +223,6 @@
 |:---:|---|
 | 2024.03 ~ | 🚀 **직직직 대표** (Founder) |
 | 2022.08 ~ 2024.01 | 🔬 동아대학교 CGLAB 학부인턴 |
-| 2021.09 ~ 2022.08 | 🔬 동아대학교 PLLAB 학부인턴 |
 | 2022 | 🎤 GDSC Conference **Code Bridge** 총괄 [🔗](https://gdsc-donga.github.io/codebridge) |
-| 1기 | 👥 Google Developer Student Clubs DAU 1기 **Lead** 수료 |
+| 2021.09 ~ 2022.08 | 🔬 동아대학교 PLLAB 학부인턴 |
+| 1기 | 👥 Google Developer Student Clubs DAU 1기 **Lead** |
