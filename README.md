@@ -38,26 +38,38 @@
 
 <table>
 <tr>
-<td align="center" width="33%">
-<a href="https://www.3jik.com/landing/jik"><img src="https://cdn.simpleicons.org/googlechrome/2F63E8" width="52" height="52" /></a>
-<h3>직직직 홈페이지</h3>
-<sub>서비스 소개 · 시작하기</sub>
+<td align="center" valign="top" width="240">
+<br>
+<a href="https://www.3jik.com/landing/jik"><img src="https://cdn.simpleicons.org/googlechrome/2F63E8" width="56" height="56" /></a>
+<br><br>
+<b>직직직&nbsp;홈페이지</b>
+<br>
+<sub>3jik.com</sub>
 <br><br>
 <a href="https://www.3jik.com/landing/jik"><img src="https://img.shields.io/badge/바로가기_→-2F63E8?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-</td>
-<td align="center" width="33%">
-<a href="https://www.instagram.com/jik3_official/"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="52" height="52" /></a>
-<h3>Instagram</h3>
-<sub>@jik3_official · 현장 소식</sub>
 <br><br>
-<a href="https://www.instagram.com/jik3_official/"><img src="https://img.shields.io/badge/팔로우하기_→-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 </td>
-<td align="center" width="33%">
-<a href="https://blog.naver.com/jik3_ops"><img src="https://cdn.simpleicons.org/naver/03C75A" width="52" height="52" /></a>
-<h3>네이버 블로그</h3>
-<sub>jik3_ops · 현장 꿀팁</sub>
+<td align="center" valign="top" width="240">
+<br>
+<a href="https://www.instagram.com/jik3_official/"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="56" height="56" /></a>
 <br><br>
-<a href="https://blog.naver.com/jik3_ops"><img src="https://img.shields.io/badge/구독하기_→-03C75A?style=for-the-badge&logo=naver&logoColor=white" /></a>
+<b>인스타그램</b>
+<br>
+<sub>@jik3_official</sub>
+<br><br>
+<a href="https://www.instagram.com/jik3_official/"><img src="https://img.shields.io/badge/바로가기_→-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<br><br>
+</td>
+<td align="center" valign="top" width="240">
+<br>
+<a href="https://blog.naver.com/jik3_ops"><img src="https://cdn.simpleicons.org/naver/03C75A" width="56" height="56" /></a>
+<br><br>
+<b>네이버&nbsp;블로그</b>
+<br>
+<sub>blog.naver.com/jik3_ops</sub>
+<br><br>
+<a href="https://blog.naver.com/jik3_ops"><img src="https://img.shields.io/badge/바로가기_→-03C75A?style=for-the-badge&logo=naver&logoColor=white" /></a>
+<br><br>
 </td>
 </tr>
 </table>
