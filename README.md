@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F63E8,100:7FB2FF&height=200&section=header&text=Leeseungmin&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Founder%20of%20%EC%A7%81%EA%B3%B5%20%C2%B7%20Android%20Developer&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F63E8,100:7FB2FF&height=200&section=header&text=Leeseungmin&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Founder%20of%20%EC%A7%81%EC%A7%81%EC%A7%81%20%C2%B7%20Android%20Developer&descAlignY=58&descSize=18" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=22&duration=3000&pause=800&color=2F63E8&center=true&vCenter=true&width=560&lines=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94+%F0%9F%91%8B;%EA%B1%B4%EC%84%A4+%EC%9D%B8%EB%A0%A5+%EB%A7%A4%EC%B9%AD+%ED%94%8C%EB%9E%AB%ED%8F%BC+%EC%A7%81%EC%A7%81%EC%A7%81+%EB%8C%80%ED%91%9C;Kotlin+%C2%B7+Android+%C2%B7+Kopring" />
 
@@ -11,7 +11,7 @@
 <a href="https://sammundong.github.io/jjj-blog/"><img src="https://img.shields.io/badge/직직직_블로그-GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white" /></a>
 <br>
 <img src="https://img.shields.io/badge/Awards-13-FFB400?style=flat-square" />
-<img src="https://img.shields.io/badge/Founder-직공-2F63E8?style=flat-square" />
+<img src="https://img.shields.io/badge/Founder-직직직-2F63E8?style=flat-square" />
 <img src="https://img.shields.io/badge/GDSC_DAU-1st_Lead-4285F4?style=flat-square&logo=google&logoColor=white" />
 <img src="https://img.shields.io/badge/Busan-Korea-00A3E0?style=flat-square" />
 
@@ -21,7 +21,7 @@
 
 ## 🙋‍♂️ About Me
 
-- 🚀 **직공 대표** — 부울경 건설 현장과 기능공·인력을 잇는 매칭 플랫폼 **직직직**을 만들고 있어요.
+- 🚀 **직직직 대표** — 부울경 건설 현장과 기능공·인력을 잇는 매칭 플랫폼을 만들고 있어요.
 - 📱 **Android / Kotlin** 으로 앱을 만들고, 서버는 **Kopring(Kotlin + Spring)** 을 공부하고 있어요.
 - 🎨 동아대 **CGLAB · PLLAB** 학부인턴으로 그래픽스(OpenGL · WebGL · Metal) 등을 공부했어요.
 - 👥 **GDSC DAU 1기 Lead** 로 커뮤니티를 이끌고, 컨퍼런스 **Code Bridge** 를 총괄했어요.
@@ -139,7 +139,7 @@
 <p align="center">부울경 건설 현장과 기능공 · 기업 · 인력사무소를<br>한 번에 잇는 매칭 서비스를 만들어요.</p>
 <p align="center"><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" /> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" /> <img src="https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white" /></p>
 <p>▸ <a href="https://www.3jik.com/landing/jik"><b>직직직</b></a> — 서비스 기획부터 앱 · 서버 개발까지<br>
-▸ <a href="https://github.com/sammundong/JikGong_co."><b>JikGong_co.</b></a> — 기업용 직공 서비스</p>
+▸ <a href="https://github.com/sammundong/JikGong_co."><b>JikGong_co.</b></a> — 기업용 직직직 서비스</p>
 </td>
 <td width="50%" valign="top">
 <h3 align="center">🤖<br>콘텐츠 자동화</h3>
@@ -156,7 +156,7 @@
 <p align="center"><sub><b>MOBILE · Android · Flutter</b></sub></p>
 <p align="center">Android와 Flutter로 실제 사용자가 쓰는 앱을 만들어요.</p>
 <p align="center"><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" /> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" /> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" /></p>
-<p>▸ <b>직공 앱</b> — 건설 인력 매칭 Android 앱<br>
+<p>▸ <b>직직직 앱</b> — 건설 인력 매칭 Android 앱<br>
 ▸ <a href="https://github.com/sammundong/milwallet"><b>밀월렛</b></a> — 군인 자기계발 플랫폼<br>
 ▸ <a href="https://github.com/sammundong/kotlin_study"><b>kotlin_study</b></a> — Kotlin 스터디</p>
 </td>
@@ -221,7 +221,7 @@
 
 | 기간 | 내용 |
 |:---:|---|
-| 2024.03 ~ | 🚀 **직공 대표** (Founder) |
+| 2024.03 ~ | 🚀 **직직직 대표** (Founder) |
 | 2022.08 ~ 2024.01 | 🔬 동아대학교 CGLAB 학부인턴 |
 | 2021.09 ~ 2022.08 | 🔬 동아대학교 PLLAB 학부인턴 |
 | 2022 | 🎤 GDSC Conference **Code Bridge** 총괄 [🔗](https://gdsc-donga.github.io/codebridge) |
